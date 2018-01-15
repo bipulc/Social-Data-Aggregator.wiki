@@ -2,29 +2,30 @@
 
 I am using a Virtual Machine running Centos 7 on Oracle Cloud. However, the following installation procedure will work on Centos 6 or 7 running on local machine or any Cloud.
 
-####Software
+#### Software
 
 Following software are prerequisite for Confluent Kafka. I have used Open Source confluent Kafka version 3.3.1 for my development. 
 
-[To do - upgrade to Kafka 4.0]
+_To do - upgrade to Kafka 4.0_
 
 I have used Python to develop the data collection and writer code and thats the reason for using Confluent Kafka and not Apache Kafka. Confluent Kafka supports API in many other programming language including Python.
 
-Java - jdk-8u151-linux-x64.rpm
-Confluent Kafka - confluent-oss-3.3.1-2.11.tar.gz
-Confluent Kafka Python client
-DataCollector-Writer -  from github
+* Java - jdk-8u151-linux-x64.rpm
+* Confluent Kafka - confluent-oss-3.3.1-2.11.tar.gz
+* Confluent Kafka Python client
+* Code from Social-Data-Aggregator (this) repository
 
-Directory structure
+#### Directory structure
+
+Software and code are installed in the following directory structure on VM.
 
 /kafka  - For Kafka log file
 /bdsw - For software installation
 /bdsw/Social-Data-Aggregator-master - For dataCollection and dataWriter code
 
+#### Install Oracle Java
+
 Copy Java anad Confluent Kafka software files to /bdsw
-
-Install Oracle Java
-
 sudo rpm -Uvh /bdsw/jdk-8u151-linux-x64.rpm
 
 Install Confluent Kafka 3.3.1
