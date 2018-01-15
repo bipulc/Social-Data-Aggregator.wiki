@@ -33,12 +33,14 @@ Copy Java software files to /bdsw and run
 
 Copy Confluent Kafka software file to /bdsw directory and run
 
-`gunzip confluent-oss-3.3.1-2.11.tar.gz
-tar xvf confluent-oss-3.3.1-2.11.tar.gz`
+`gunzip confluent-oss-3.3.1-2.11.tar.gz`
+`tar xvf confluent-oss-3.3.1-2.11.tar.gz`
 
-Add hostname to /etc/hosts
+#### Add hostname to /etc/hosts
 
-Kafka processes need to resolve hostname from IP addresses. On one occasion, kafka processes failed to start due to missing hostname from /etc/hosts file and as a resolution / workaround add hostname to /etc/hosts file.
+Kafka process needs to resolve hostname from IP addresses. On one occasion, kafka process failed to start due to missing hostname from /etc/hosts file and as a resolution / workaround add hostname to /etc/hosts
+***
+ file.
 
 Start Confluent Kafka
 
@@ -174,3 +176,5 @@ Navigate to Social-Data-Aggregator-master/bin
 
 ./dataWriter.py -c ../etc/configfile
 
+
+***
