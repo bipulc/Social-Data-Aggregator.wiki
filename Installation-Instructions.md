@@ -19,19 +19,22 @@ I have used Python to develop the data collection and writer code and thats the 
 
 Software and code are installed in the following directory structure on VM.
 
-/kafka  - For Kafka log file
-/bdsw - For software installation
-/bdsw/Social-Data-Aggregator-master - For dataCollection and dataWriter code
+* /kafka  - For Kafka log file
+* /bdsw - For software installation
+* /bdsw/Social-Data-Aggregator-master - For dataCollection and dataWriter code
 
 #### Install Oracle Java
 
-Copy Java anad Confluent Kafka software files to /bdsw
-sudo rpm -Uvh /bdsw/jdk-8u151-linux-x64.rpm
+Copy Java software files to /bdsw and run
 
-Install Confluent Kafka 3.3.1
+`sudo rpm -Uvh /bdsw/jdk-8u151-linux-x64.rpm`
 
-gunzip confluent-oss-3.3.1-2.11.tar.gz
-tar xvf confluent-oss-3.3.1-2.11.tar.gz
+#### Install Confluent Kafka 3.3.1
+
+Copy Confluent Kafka software file to /bdsw directory and run
+
+`gunzip confluent-oss-3.3.1-2.11.tar.gz
+tar xvf confluent-oss-3.3.1-2.11.tar.gz`
 
 Add hostname to /etc/hosts
 
