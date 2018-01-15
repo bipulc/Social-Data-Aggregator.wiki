@@ -1,10 +1,12 @@
-# Confluent Kafka 3.3.1 and Kafka Python Client Installation on a Single Node VM
+### Confluent Kafka 3.3.1 and Kafka Python Client Installation on a Single Node VM
 
 I am using a Virtual Machine running Centos 7 on Oracle Cloud. However, the following installation procedure will work on Centos 6 or 7 running on local machine or any Cloud.
 
-Software
+####Software
 
-Following softwares are pre-requisite for Confluent Kafka. I have used Open Source confluent kafka version 3.3.1 for my development. To do - upgrade kafka to 4.0. 
+Following software are prerequisite for Confluent Kafka. I have used Open Source confluent Kafka version 3.3.1 for my development. 
+
+[To do - upgrade to Kafka 4.0]
 
 I have used Python to develop the data collection and writer code and thats the reason for using Confluent Kafka and not Apache Kafka. Confluent Kafka supports API in many other programming language including Python.
 
