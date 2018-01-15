@@ -38,47 +38,43 @@ Copy Confluent Kafka software file to /bdsw directory and run
 
 #### Add hostname to /etc/hosts
 
-Kafka process needs to resolve hostname from IP addresses. On one occasion, kafka process failed to start due to missing hostname from /etc/hosts file and as a resolution / workaround add hostname to /etc/hosts
-***
- file.
+Kafka process needs to resolve hostname from IP addresses. On one occasion, kafka process failed to start due to missing hostname from /etc/hosts file and as a resolution / workaround add hostname to /etc/hosts file.
 
-Start Confluent Kafka
+#### Start Confluent Kafka
 
-cd /bdsw/confluent-3.3.1/bin
-./confluent start
+Navigate to /bdsw/confluent-3.3.1/bin and run
+`./confluent start`
 
-[ravello@k-node1 bin]$ ./confluent start
-Starting zookeeper
-zookeeper is [UP]
-Starting kafka
-kafka is [UP]
-Starting schema-registry
-schema-registry is [UP]
-Starting kafka-rest
-kafka-rest is [UP]
-Starting connect
-connect is [UP]
+`[ravello@k-node1 bin]$ ./confluent start`
+`Starting zookeeper`
+`zookeeper is [UP]`
+`Starting kafka`
+`kafka is [UP]`
+`Starting schema-registry`
+`schema-registry is [UP]`
+`Starting kafka-rest`
+`kafka-rest is [UP]`
+`Starting connect`
+`connect is [UP]`
 
+#### Check Status
 
+`[ravello@k-node1 bin]$ ./confluent status`
+`connect is [UP]`
+`kafka-rest is [UP]`
+`schema-registry is [UP]`
+`kafka is [UP]`
+`zookeeper is [UP]`
 
-Check Status
-
-[ravello@k-node1 bin]$ ./confluent status
-connect is [UP]
-kafka-rest is [UP]
-schema-registry is [UP]
-kafka is [UP]
-zookeeper is [UP]
-
-
-Change location of log directory
+#### Change location of log directory
 
 By default, the Confluent Kafka writes data to /tmp directory
+
 
 -rw-rw-r--. 1 ravello ravello   24 Jan 10 16:45 confluent.current
 drwx------. 7 ravello ravello 4096 Jan 10 16:46 confluent.S9PSJvdk
 
-The actual location is in file /tmp/confluent.current.
+And pointer to actual location of Kafka logs and other associated artifacts is in file /tmp/confluent.current.
 
 In order to write Kafka topic data to location other than /tmp, 
 
