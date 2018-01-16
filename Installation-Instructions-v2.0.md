@@ -33,8 +33,10 @@ Copy Java software files to /bdsw and run
 
 Copy Confluent Kafka software file to /bdsw directory and run
 
-`gunzip confluent-oss-3.3.1-2.11.tar.gz`
-`tar xvf confluent-oss-3.3.1-2.11.tar.gz`
+```
+gunzip confluent-oss-3.3.1-2.11.tar.gz
+tar xvf confluent-oss-3.3.1-2.11.tar.gz
+```
 
 #### Add hostname to /etc/hosts
 
@@ -43,19 +45,21 @@ Kafka process needs to resolve hostname from IP addresses. On one occasion, kafk
 #### Start Confluent Kafka
 
 Navigate to /bdsw/confluent-3.3.1/bin and run
-`./confluent start`
+```
+./confluent start
 
-`[ravello@k-node1 bin]$ ./confluent start`
-`Starting zookeeper`
-`zookeeper is [UP]`
-`Starting kafka`
-`kafka is [UP]`
-`Starting schema-registry`
-`schema-registry is [UP]`
-`Starting kafka-rest`
-`kafka-rest is [UP]`
-`Starting connect`
-`connect is [UP]`
+[ravello@k-node1 bin]$ ./confluent start
+Starting zookeeper
+zookeeper is [UP]
+Starting kafka
+kafka is [UP]
+Starting schema-registry
+schema-registry is [UP]
+Starting kafka-rest
+kafka-rest is [UP]
+Starting connect
+connect is [UP]
+```
 
 #### Check Status
 
