@@ -132,7 +132,7 @@ sudo yum install gcc
 sudo yum install librdkafka-devel
 pip install python-devel
 pip install confluent-kafka
-
+```
 #### Install Data-Aggregator scripts
 
 Download code from github using “clone or download -> download zip” and transfer the archive Social-Data-Aggregator-master.zip to the target host. Unzip the archive and you will have the following directory and files.
