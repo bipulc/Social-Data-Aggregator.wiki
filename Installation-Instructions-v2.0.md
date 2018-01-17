@@ -121,25 +121,23 @@ sudo yum --enablerepo=remi install librdkafka-devel
 sudo pip27 install confluent-kafka
 ```
 
-#### Install Confluent Kafka python client On Centos 6
+#### Install Confluent Kafka python client On Centos 7
 
-# Install Python 2.7
+Install Python 2.7. Daniel Eriksson's blog on installing latest version Python is great resource for this purpose.
 https://danieleriksson.net/2017/02/08/how-to-install-latest-python-on-centos/
 
-# Install gcc
+Install other required packages
+```
 sudo yum install gcc
-
-# Install librdkafka-devel
 sudo yum install librdkafka-devel
-
-# Install confluent-kafka
 pip install python-devel
 pip install confluent-kafka
 
-Install Data-Aggregator scripts
+#### Install Data-Aggregator scripts
 
 Download code from github using “clone or download -> download zip” and transfer the archive Social-Data-Aggregator-master.zip to the target host. Unzip the archive and you will have the following directory and files.
 
+```
 Social-Data-Aggregator-master/
 ├── DataCollection_twitter_fb.jpg
 ├── README.md
@@ -151,32 +149,35 @@ Social-Data-Aggregator-master/
 ├── etc
 │   └── configfile
 └── logical_architecture.jpg
+```
 
 Before using the dataCollection or dataWriter code, you need to review and modify configfile. All the attributes in the configfile have comments associated with them. Change the location to write log file, out put files and also the tokens to collect.
 
-Create Kafka Topic
+#### Create Kafka Topic
 
 Before start collecting data, create the kafka topic. I am using a topic with 2 partitions (as I will have 2 consumers). Replication factor is 1 as it is a single broker installation.
 
 Navigate to /bdsw/confluent-3.3.1 /bin and execute
 
+```
 ./kafka-topics --zookeeper localhost:2181 --create --topic twitter_raw_data --replication-factor 1 --partitions 2
-
 And check the topic using 
-
 ./kafka-topics --zookeeper localhost:2181 --list
+```
 
-Collect Twitter Data
+#### Collect Twitter Data
 
-Navigate to Social-Data-Aggregator-master/bin
-
+Navigate to Social-Data-Aggregator-master/bin and run
+```
 ./dataCollection.py -c ../etc/configfile -s twitter
+```
 
-Write Data to local FS
+#### Write Data to local FS
 
 Navigate to Social-Data-Aggregator-master/bin
-
+```
 ./dataWriter.py -c ../etc/configfile
-
+```
+dataWriter.py script reads data from Kafka topic and write to local file system (or HDFS depending on configuration setting). The location of output files are defined in the configuration file.
 
 ***
