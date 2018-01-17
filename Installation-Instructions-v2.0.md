@@ -63,20 +63,23 @@ connect is [UP]
 
 #### Check Status
 
-`[ravello@k-node1 bin]$ ./confluent status`
-`connect is [UP]`
-`kafka-rest is [UP]`
-`schema-registry is [UP]`
-`kafka is [UP]`
-`zookeeper is [UP]`
+```
+[ravello@k-node1 bin]$ ./confluent status
+connect is [UP]
+kafka-rest is [UP]
+schema-registry is [UP]
+kafka is [UP]
+zookeeper is [UP]
+```
 
 #### Change location of log directory
 
 By default, the Confluent Kafka writes data to /tmp directory
 
-
+```
 -rw-rw-r--. 1 ravello ravello   24 Jan 10 16:45 confluent.current
 drwx------. 7 ravello ravello 4096 Jan 10 16:46 confluent.S9PSJvdk
+```
 
 And pointer to actual location of Kafka logs and other associated artifacts is in file /tmp/confluent.current.
 
@@ -84,42 +87,41 @@ In order to write Kafka topic data to location other than /tmp,
 
 modify server.properties file in /bdsw/confluent-3.3.1/etc/kafka directory.
 
+```
 Uncomment 
 #delete.topic.enable=true  to allow deletion of topic
 
-# A comma seperated list of directories under which to store log files
+#A comma seperated list of directories under which to store log files
 #log.dirs=/tmp/kafka-logs
 log.dirs=/kafka/data
 
 modify zookeeper.properties file
 
-# the directory where the snapshot is stored.
+#the directory where the snapshot is stored.
 #dataDir=/tmp/zookeeper
 dataDir=/kafka/zookeeper
+```
 
 and restart confluent
 
-Install Confluent Kafka python client
+#### Install Confluent Kafka python client On Centos 6
 
-On Centos 6
-Install Python 2.7 
-
+Install Python 2.7. Daniel Eriksson's blog on installing latest version Python is great resource for this purpose.
 https://danieleriksson.net/2017/02/08/how-to-install-latest-python-on-centos/
 
-# Install gcc
+Install other required packages
+```
 sudo yum install gcc
-# Install librdkafka-devel
-
-Need to enable REMI repo for librdkafka-devel in Centos 6.
-
+```
+For Centos 6, enable REMI repo for librdkafka-devel.
+```
 sudo wget http://rpms.famillecollet.com/enterprise/remi-release-6.rpm
 sudo rpm -Uvh remi-release-6.rpm
 sudo yum --enablerepo=remi install librdkafka-devel
-
-# Install confluent-kafka
 sudo pip27 install confluent-kafka
+```
 
-On Centos 7
+#### Install Confluent Kafka python client On Centos 6
 
 # Install Python 2.7
 https://danieleriksson.net/2017/02/08/how-to-install-latest-python-on-centos/
