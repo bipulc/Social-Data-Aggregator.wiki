@@ -133,6 +133,13 @@ sudo yum install librdkafka-devel
 pip install python-devel
 pip install confluent-kafka
 ```
+#### Install tweepy Python Package
+
+In the dataCollection and dataWriter script, I make use of tweepy package to collect data from Twitter.
+```
+pip install tweepy
+```
+
 #### Install Data-Aggregator scripts
 
 Download code from github using “clone or download -> download zip” and transfer the archive Social-Data-Aggregator-master.zip to the target host. Unzip the archive and you will have the following directory and files.
