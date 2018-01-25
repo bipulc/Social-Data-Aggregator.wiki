@@ -100,6 +100,9 @@ modify zookeeper.properties file
 #the directory where the snapshot is stored.
 #dataDir=/tmp/zookeeper
 dataDir=/kafka/zookeeper
+
+also set the following environment variable
+CONFLUENT_CURRENT=/kafka/data
 ```
 
 and restart confluent
