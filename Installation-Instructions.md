@@ -152,11 +152,13 @@ Download code from github using “clone or download -> download zip” and tran
 Social-Data-Aggregator-master/
 ├── DataCollection_twitter_fb.jpg
 ├── README.md
-├── bin
-│   ├── dataCollection.py
-│   ├── dataWriter.py
-│   ├── libdataCollection.py
-│   └── libdataWriter.py
+bin
+├── dataCollection.ksh
+├── dataCollection.py
+├── dataWriter.ksh
+├── dataWriter.py
+├── libdataCollection.py
+└── libdataWriter.py
 ├── etc
 │   └── configfile
 └── logical_architecture.jpg
