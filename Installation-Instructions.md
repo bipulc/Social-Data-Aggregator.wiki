@@ -20,7 +20,8 @@ I have used Python to develop the data collection and writer code and thats the 
 Software and code are installed in the following directory structure on VM.
 
 * /kafka  - For Kafka log file
-* /bdsw - For software installation
+* /bdsw   - For software installation
+* /data   - To write Twitter events from kafka to local Filesystem or HDFS
 * /bdsw/Social-Data-Aggregator-master - For dataCollection and dataWriter code
 
 #### Install Oracle Java
