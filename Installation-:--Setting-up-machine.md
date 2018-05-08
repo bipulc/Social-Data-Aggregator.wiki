@@ -1,4 +1,5 @@
 ### Setting up host for Kafka and related software installation
+I am using Oracle Linux 7.2 for this project.
 
 I will be using a dedicated user 'dataagg' for all software installation.
 
