@@ -3,14 +3,14 @@
 I will be using a dedicated user 'dataagg' for all software installation.
 Following directory structure will be used for software installation.
 
-| Directory | Description |
-|---|---|
-| /opt/software | Temp directory for software binaries |
-| /opt/kafka | Confluent Kafka installation |
-| /opt/flume | Apache Flume installation |
-| /opt/hadoop | Core hadoop installation |
-| /opt/spark | Apache Spark installation |
-| /opt/data-aggregrator | Code for this project |
+| Directory | Description | Software version |
+|---|---|---|
+| /opt/software | Temp directory for software binaries | N/A |
+| /opt/kafka | Confluent Kafka installation | 4.1 |
+| /opt/flume | Apache Flume installation | TBD |
+| /opt/hadoop | Core hadoop installation | TBD |
+| /opt/spark | Apache Spark installation | TBD |
+| /opt/data-aggregrator | Code for this project | |
 
 Following directory structure will be used for storing data
 
@@ -20,12 +20,3 @@ Following directory structure will be used for storing data
 | /data/hadoop | Data written to HDFS |
 | /data/localfs | Data written to local file system|
 
-
-Software version
-
-Kafka - 4.1 
-Hadoop 
-Flume
-Hive *
-HBase *
-Spark
