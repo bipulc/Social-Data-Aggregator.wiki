@@ -3,18 +3,22 @@
 I will be using a dedicated user 'dataagg' for all software installation.
 Following directory structure will be used for software installation.
 
-* /opt/software —> Temp directory for software binaries
-* /opt/kafka -> Confluent Kafka installation
-* /opt/flume -> Apache Flume installation
-* /opt/hadoop -> Core hadoop installation
-* /opt/spark -> Apache Spark installation
-* /opt/data-aggregrator -> Code for this project.
+| Directory | Description |
+|---|---|
+| /opt/software | Temp directory for software binaries |
+| /opt/kafka | Confluent Kafka installation |
+| /opt/flume | Apache Flume installation |
+| /opt/hadoop | Core hadoop installation |
+| /opt/spark | Apache Spark installation |
+| /opt/data-aggregrator | Code for this project |
 
 Following directory structure will be used for storing data
 
-* /data/kafka -> 
-    /data/hadoop
-    /data/localfs
+| Directory | Description |
+|---|---|
+| /data/kafka | Kafka logs, checkpoint and zookeeper files|
+| /data/hadoop | Data written to HDFS |
+| /data/localfs | Data written to local file system|
 
 
 Software version
