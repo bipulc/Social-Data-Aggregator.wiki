@@ -1,6 +1,7 @@
 ### Setting up host for Kafka and related software installation
 
 I will be using a dedicated user 'dataagg' for all software installation.
+
 Following directory structure will be used for software installation.
 
 | Directory | Description | Software version |
