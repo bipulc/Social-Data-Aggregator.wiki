@@ -1,25 +1,18 @@
--- Documentation in progress
+### Setting up host for Kafka and related software installation
 
-Username - dataagg
-Password - *******
+I will be using a dedicated user 'dataagg' for all software installation.
+Following directory structure will be used for software installation.
 
-File system structure
+* /opt/software —> Temp directory for software binaries
+* /opt/kafka -> Confluent Kafka installation
+* /opt/flume -> Apache Flume installation
+* /opt/hadoop -> Core hadoop installation
+* /opt/spark -> Apache Spark installation
+* /opt/data-aggregrator -> Code for this project.
 
-Software installed in 
+Following directory structure will be used for storing data
 
-/opt:
-
-    /opt/software —> software binaries
-    /opt/kafka
-    /opt/flume
-    /opt/hadoop
-    /opt/spark
-    /opt/Social-Data-Aggregator-master
-
-Data collection directories:
-
-/data
-    /data/kafka
+* /data/kafka -> 
     /data/hadoop
     /data/localfs
 
