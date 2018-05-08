@@ -134,7 +134,7 @@ Install other required packages
 ```
 sudo yum install gcc
 sudo yum install librdkafka-devel
-pip install python-devel
+sudo yum install python-devel
 pip install confluent-kafka
 ```
 #### Install tweepy Python Package
